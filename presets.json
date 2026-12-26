@@ -1,0 +1,112 @@
+[
+  {
+    "id": "amazon",
+    "name": "Amazon Main Image",
+    "w": 2000,
+    "h": 2000,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.92,
+    "fill": 0.85
+  },
+  {
+    "id": "ebay",
+    "name": "eBay Listing",
+    "w": 1600,
+    "h": 1600,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.85
+  },
+  {
+    "id": "shopify",
+    "name": "Shopify Product",
+    "w": 2048,
+    "h": 2048,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.88
+  },
+  {
+    "id": "etsy",
+    "name": "Etsy Listing",
+    "w": 2000,
+    "h": 2000,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.85
+  },
+  {
+    "id": "walmart",
+    "name": "Walmart Marketplace",
+    "w": 2000,
+    "h": 2000,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.92,
+    "fill": 0.85
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram Square",
+    "w": 1080,
+    "h": 1080,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.9
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok Shop",
+    "w": 1080,
+    "h": 1080,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.85
+  },
+  {
+    "id": "shopee",
+    "name": "Shopee Listing",
+    "w": 1024,
+    "h": 1024,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.85
+  },
+  {
+    "id": "temu",
+    "name": "Temu Main Image",
+    "w": 1600,
+    "h": 1600,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.85
+  },
+  {
+    "id": "temu-apparel",
+    "name": "Temu Apparel 3:4",
+    "w": 1340,
+    "h": 1785,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.85
+  },
+  {
+    "id": "aliexpress",
+    "name": "AliExpress Main Image",
+    "w": 1000,
+    "h": 1000,
+    "background": "#ffffff",
+    "format": "image/jpeg",
+    "quality": 0.9,
+    "fill": 0.85
+  }
+]

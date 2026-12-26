@@ -1,0 +1,12 @@
+id,name,width,height,background,format,quality,fill
+amazon,Amazon Main Image,2000,2000,#ffffff,image/jpeg,0.92,0.85
+ebay,eBay Listing,1600,1600,#ffffff,image/jpeg,0.9,0.85
+shopify,Shopify Product,2048,2048,#ffffff,image/jpeg,0.9,0.88
+etsy,Etsy Listing,2000,2000,#ffffff,image/jpeg,0.9,0.85
+walmart,Walmart Marketplace,2000,2000,#ffffff,image/jpeg,0.92,0.85
+instagram,Instagram Square,1080,1080,#ffffff,image/jpeg,0.9,0.9
+tiktok,TikTok Shop,1080,1080,#ffffff,image/jpeg,0.9,0.85
+shopee,Shopee Listing,1024,1024,#ffffff,image/jpeg,0.9,0.85
+temu,Temu Main Image,1600,1600,#ffffff,image/jpeg,0.9,0.85
+temu-apparel,Temu Apparel 3:4,1340,1785,#ffffff,image/jpeg,0.9,0.85
+aliexpress,AliExpress Main Image,1000,1000,#ffffff,image/jpeg,0.9,0.85
